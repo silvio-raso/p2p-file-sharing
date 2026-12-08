@@ -226,7 +226,7 @@ docs/REPORT.md         technical report: requirements, design, Azure + Docker de
 ```
 
 ## Author
-**Silvio Raso** ([@codingsr-01](https://github.com/codingsr-01))
+**Silvio Raso** ([@silvio-raso](https://github.com/silvio-raso))
 
 Project for *Sistemi Distribuiti e Cloud Computing* (Prof. Domenico Talia, Prof. Loris Belcastro), MSc in Computer Engineering, University of Calabria, A.Y. 2021/22.
 
